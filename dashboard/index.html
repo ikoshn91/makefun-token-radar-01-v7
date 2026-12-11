@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — which pre-token protocol is worth farming next?</title>
+<meta name="description" content="219 farmable pre-token protocols ranked by a fitted regression, each with a costed farm plan and EV. 758/758 accounted.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="tb">
+<div class="bd"><span class="logo" aria-hidden="true"></span>
+<div><div class="brand-name">TOKEN RADAR</div>
+<div class="brand-sub">Pre-token protocols, ranked by what a launch would be worth</div></div></div>
+<nav class="tabs" id="tabs" aria-label="Views">
+<button data-view="board" class="tab on">Board</button>
+<button data-view="farm" class="tab">Farm guide</button>
+<button data-view="model" class="tab">Model</button>
+<button data-view="aside" class="tab">Set aside</button>
+<button data-view="live" class="tab">Live tokens</button>
+</nav>
+<div class="top-actions">
+<button id="paletteBtn" class="btn ghost" title="Command palette (Ctrl+K)"><kbd>Ctrl</kbd><kbd>K</kbd> Search</button>
+<button id="densityBtn" class="btn ghost" title="Toggle row density">Compact</button>
+<span class="snap" id="snapMeta"></span>
+</div>
+</header>
+<main id="view" class="wrap" aria-live="polite">
+<div class="skel" aria-hidden="true"><div class="sk sk-title"></div><div class="sk sk-line"></div><div class="sk sk-table"></div></div>
+</main>
+<footer class="wrap foot" id="foot"></footer>
+<div id="scrim" hidden></div>
+<aside id="dlg" class="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgTitle">
+<div class="dlg-head"><div>
+<div class="dlg-kicker" id="dlgKicker"></div><h2 id="dlgTitle"></h2><div class="dlg-sub" id="dlgSub"></div>
+</div><button id="dlgClose" class="iconbtn" aria-label="Close detail">&times;</button></div>
+<div class="dlg-tabs" role="tablist">
+<button data-dtab="model" class="dt on" role="tab">Model</button>
+<button data-dtab="farm" class="dt" role="tab">Farm plan</button>
+<button data-dtab="compare" class="dt" role="tab">Compare</button>
+</div>
+<div id="dlgBody" class="dlg-body"></div>
+</aside>
+<div id="pal" class="pal" hidden role="dialog" aria-modal="true" aria-label="Command palette">
+<input id="paletteInput" type="text" placeholder="Jump to protocol, view, action..." autocomplete="off" spellcheck="false">
+<div id="paletteList" class="palette-list" role="listbox"></div>
+<div class="palette-foot"><span>&uarr;&darr; navigate</span><span>&crarr; open</span><span>esc close</span></div>
+</div>
+<div id="ty" class="ty" hidden></div>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
